@@ -1,0 +1,21 @@
+[{
+        "name": "DiscFan",
+        "url": "https://discfan.net/attendance.php",
+        "cookie": "###"
+    },
+    {
+        "name": "HD time",
+        "url": "https://hdtime.org/attendance.php",
+        "cookie": "###"
+    },
+    {
+        "name": "CD File",
+        "url": "https://pt.cdfile.org/attendance.php",
+        "cookie": "###"
+    },
+    {
+        "name": "A Fun",
+        "url": "https://www.ptlover.cc/attendance.php",
+        "cookie": "###"
+    }
+]
